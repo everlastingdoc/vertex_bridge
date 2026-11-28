@@ -1,0 +1,25 @@
+#tt_vertex_tag_bridge .vertex-tag-bridge-url {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5em;
+}
+
+#tt_vertex_tag_bridge .vertex-tag-bridge-url input {
+    flex: 1 1 15em;
+    min-width: 0;
+}
+
+#tt_vertex_tag_bridge .menu_button {
+    margin: 0;
+    width: auto;
+}
+
+#tt_vertex_tag_bridge .vertex-tag-bridge-help {
+    font-size: 0.85em;
+    line-height: 1.55;
+}
+
+#tt_vertex_tag_bridge [hidden] {
+    display: none !important;
+}

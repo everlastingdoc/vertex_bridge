@@ -1,0 +1,13 @@
+{
+  "name": "tt-vertex-tag-bridge",
+  "version": "0.1.0",
+  "description": "Use TauriTavern's native Vertex AI provider for BaiBai Image tag generation.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check bridge.js && node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

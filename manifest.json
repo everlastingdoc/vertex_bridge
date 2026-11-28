@@ -1,0 +1,15 @@
+{
+  "display_name": "Vertex 桥接 · 柏宝绘 Tag",
+  "loading_order": 12,
+  "requires": [],
+  "optional": [],
+  "js": "index.js?ver=0.1.0",
+  "css": "style.css?ver=0.1.0",
+  "hooks": {
+    "activate": "activate"
+  },
+  "author": "Vertex Tag Bridge contributors",
+  "version": "0.1.0",
+  "auto_update": false,
+  "minimum_client_version": "1.12.13"
+}

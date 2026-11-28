@@ -1,0 +1,35 @@
+<div id="tt_vertex_tag_bridge" class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b>Vertex 桥接 · 柏宝绘 Tag</b>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+        <label class="checkbox_label">
+            <input id="tt_vertex_tag_bridge_enabled" type="checkbox">
+            <span>启用 Vertex 桥接</span>
+        </label>
+
+        <label for="tt_vertex_tag_bridge_url">柏宝绘副 API 地址</label>
+        <div class="vertex-tag-bridge-url">
+            <input id="tt_vertex_tag_bridge_url" class="text_pole" type="url" readonly spellcheck="false">
+            <button class="menu_button" type="button" data-copy-url>复制地址</button>
+        </div>
+        <p class="vertex-tag-bridge-help">在柏宝绘「副 API」里添加此地址，手填模型 ID，Key 留空。再将「生成 tag 使用」设为该渠道。</p>
+
+        <label for="tt_vertex_tag_bridge_auth">Vertex 鉴权方式</label>
+        <select id="tt_vertex_tag_bridge_auth" class="text_pole">
+            <option value="express">Express（API Key）</option>
+            <option value="full">Full（服务账号）</option>
+        </select>
+
+        <label for="tt_vertex_tag_bridge_region">地区</label>
+        <input id="tt_vertex_tag_bridge_region" class="text_pole" type="text" placeholder="us-central1" autocomplete="off" spellcheck="false">
+
+        <div data-project-row>
+            <label for="tt_vertex_tag_bridge_project">Express 项目 ID（选填）</label>
+            <input id="tt_vertex_tag_bridge_project" class="text_pole" type="text" autocomplete="off" spellcheck="false">
+        </div>
+
+        <p class="vertex-tag-bridge-help" role="status" aria-live="polite"></p>
+    </div>
+</div>
